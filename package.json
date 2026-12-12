@@ -1,6 +1,6 @@
 {
     "name": "@crepuse/runtime",
-    "version": "0.1.0",
+    "version": "0.1.1-rc.1",
     "description": "Core runtime abstractions for CREPUSE",
     "type": "module",
     "license": "AGPL-3.0-only",
