@@ -42,7 +42,7 @@ import { createNodeSqliteDatabase } from "@crepuse/runtime/database/sqlite/node"
 ```
 
 > [!NOTE]
-> The Node.js built-in SQLite module (`node:sqlite`) is available natively in Node.js v22.5.0+.
+> The Node.js built-in SQLite module (`node:sqlite`) is available natively in Node.js v22.16.0+ or Node.js v23.11.0+.
 
 ---
 
